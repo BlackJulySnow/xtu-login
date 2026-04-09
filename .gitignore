@@ -1,0 +1,19 @@
+# 依赖
+node_modules/
+
+# 配置文件（包含密码）
+.env
+
+# 运行时生成的文件
+captcha.png
+login.log
+
+# 编辑器
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 系统文件
+.DS_Store
+Thumbs.db
