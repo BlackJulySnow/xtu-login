@@ -19,10 +19,6 @@ import fs from 'fs';
 import { DdddOcr } from 'ddddocr-node';
 import { execSync } from 'child_process';
 import os from 'os';
-import path from 'path';
-import { fileURLToPath } from 'url';
-
-const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
 // 解析命令行参数
 function parseArgs() {
