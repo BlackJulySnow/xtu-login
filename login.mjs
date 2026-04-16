@@ -56,14 +56,14 @@ const LOG_FILE = './login.log';
 
 // 日志函数 - 同时输出到控制台和写入日志文件
 function log(message) {
-  const timestamp = new Date().toISOString();
+  const timestamp = new Date().toLocaleString('zh-CN', {timeZone: 'Asia/Shanghai'});
   const logMessage = `[${timestamp}] ${message}\n`;
   console.log(message);
   fs.appendFileSync(LOG_FILE, logMessage);
 }
 
 // 清空日志文件并写入启动信息
-fs.writeFileSync(LOG_FILE, `=== 湘潭大学校园网自动登录日志 ===\n启动时间: ${new Date().toISOString()}\n\n`);
+fs.writeFileSync(LOG_FILE, `=== 湘潭大学校园网自动登录日志 ===\n启动时间: ${new Date().toLocaleString('zh-CN', {timeZone: 'Asia/Shanghai'})}\n\n`);
 
 // 优先使用命令行参数，其次使用 .env 配置
 const username = cmdParams.username || process.env.XTU_USERNAME;
